@@ -1,31 +1,3 @@
-/*
-* -----------------------------------------------------------------------------
-* 
-* Copyright <2024> <algorithms365>
-* 
-* Professional Coding Skills Workshops
-* 
-* Licensed under the MIT License:
-*  
-* https://opensource.org/licenses/MIT
-* 
-* For more information about algorithms365:
-* Visit Our Skills Website: https://skills.algorithms365.com/
-* Our Company Website: https://algorithms365.com/
-*
-* For Regular Updates Follow & Subscribe Us on Our Social Media Platforms:
-* Instagram: https://www.instagram.com/algorithms365/
-* YouTube: https://www.youtube.com/@algorithms365
-* Facebook: https://www.facebook.com/algorithms365 
-* Twitter(X): https://x.com/algorithms365
-* LinkedIn: https://www.linkedin.com/company/algorithms365-technologies-llp/
-* 
-* Join Our Communities:
-* WhatsApp: https://chat.whatsapp.com/K1K7wDMEXG0DJhqMCxFtht
-* Telegram: https://t.me/+hyVHXek9WM0zNWQ1
-* 
-* -----------------------------------------------------------------------------
-*/
 public class Operators {
 
     public static void main(String[] args) {
@@ -37,7 +9,7 @@ public class Operators {
         System.out.println("Multiplication: " + a + " * " + b + " = " + (a * b));
         System.out.println("Division: " + a + " / " + b + " = " + (a / b));
         System.out.println("Modulus: " + a + " % " + b + " = " + (a % b));
-        System.out.println("Exponentiation: " + a + " ^ " + b + " = " + (int)Math.pow(a, b));
+        System.out.println("Exponentiation: " + a + " ^ " + b + " = " + (int) Math.pow(a, b));
         System.out.println("Floor Division: " + a + " // " + b + " = " + (a / b));
 
         // Relational Operators
@@ -58,7 +30,7 @@ public class Operators {
 
         // Bitwise Operators
         System.out.println("\nBitwise Operators:");
-        int c = 5, d = 2;  // c = 101 in binary, d = 10 in binary
+        int c = 5, d = 2; // c = 101 in binary, d = 10 in binary
         System.out.println("AND: " + c + " & " + d + " -> " + (c & d));
         System.out.println("OR: " + c + " | " + d + " -> " + (c | d));
         System.out.println("XOR: " + c + " ^ " + d + " -> " + (c ^ d));
@@ -94,7 +66,8 @@ public class Operators {
         // Miscellaneous Operators
         System.out.println("\nMiscellaneous Operators:");
         int f = 6, g = 7;
-        System.out.println("Conditional expression: " + f + " > " + g + " ? " + f + " : " + g + " -> " + (f > g ? f : g));
+        System.out
+                .println("Conditional expression: " + f + " > " + g + " ? " + f + " : " + g + " -> " + (f > g ? f : g));
         System.out.println("Instance check: 5 instanceof Integer -> " + (Integer.valueOf(5) instanceof Integer));
     }
 }
